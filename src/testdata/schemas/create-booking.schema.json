@@ -1,0 +1,31 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "CreateBooking",
+    "description": "Payload accepted by POST /booking. The AI data generator validates against this before returning.",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+        "firstname",
+        "lastname",
+        "totalprice",
+        "depositpaid",
+        "bookingdates",
+        "additionalneeds"
+    ],
+    "properties": {
+        "firstname": { "type": "string", "minLength": 1, "maxLength": 50 },
+        "lastname": { "type": "string", "minLength": 1, "maxLength": 50 },
+        "totalprice": { "type": "integer", "minimum": 1, "maximum": 10000 },
+        "depositpaid": { "type": "boolean" },
+        "bookingdates": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["checkin", "checkout"],
+            "properties": {
+                "checkin": { "type": "string", "format": "date" },
+                "checkout": { "type": "string", "format": "date" }
+            }
+        },
+        "additionalneeds": { "type": "string", "minLength": 1, "maxLength": 60 }
+    }
+}

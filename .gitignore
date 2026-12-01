@@ -1,0 +1,25 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Local env files - never commit a key. .env.example is the committed template.
+.env
+*.env
+!.env.example
+
+# Generated artifacts
+/logs/
+/tta-report/
+/reports/
+allure-report/
+allure-results/
+
+# Throwaway diagnostics - may contain plaintext credentials
+*.tmp.ts
+*.tmp
+debug-*

@@ -1,0 +1,17 @@
+{
+  "testdata": {
+    "login": {
+      "email": "sanjayqa08@gmail.com",
+      "password": "Santoshi@128",
+      "invalidemail":"sanjayqaa@gmail.com",
+       "invalidpassword" : "Santoshi"
+    },
+    "register": {
+      "firstName": "Sanjay",
+      "lastName": "Rana",
+      "email": "sanjayqa08@gmail.com",
+      "telephone": "9876543210",
+      "password": "Santoshi@128"
+    }
+  }
+}
